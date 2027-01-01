@@ -24,7 +24,7 @@ The app is signed by SudoBuiltApps and checked by Apple.
 ## Install
 
 1. Quit Timberborn, and leave Steam running.
-2. Unzip the download and drag **Dam Good Manager** into your Applications folder.
+2. Double-click the download to unzip it, then drag **Dam Good Manager** into your Applications folder.
 3. Open it. The first time, macOS asks whether you're sure, because the app came from the internet.
 4. If it asks to use your Documents folder, allow it. Timberborn keeps its mods and maps there.
 5. Check the Library. It should list your mods, with the same ones on as in the game's own mod manager.
