@@ -6,6 +6,8 @@
 
 A free Mac app for [Timberborn](https://store.steampowered.com/app/1062090/_Timberborn/) that sorts your mods and maps into playsets, so you can keep a different setup for each faction and switch between them. It can also test a playset for you: it starts a new game with those mods, plays five short cycles by itself and tells you if anything crashed.
 
+The **Discover** page shows factions, maps and mods on the Steam Workshop that you don't have yet.
+
 This is a beta, so expect some rough edges.
 
 ## Download
