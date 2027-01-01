@@ -44,7 +44,7 @@ A test takes 10 to 15 minutes, and you can use your Mac while it runs.
 - The search named the wrong mod, or couldn't name one.
 - Anything that confused you, even if it worked.
 
-Use the [bug form](../../issues/new/choose), one problem per report. The [FAQ](FAQ.md#what-should-i-send) lists what helps most.
+Use the [bug form](../../issues/new/choose), one problem per report. The [FAQ](https://github.com/mdisturbed/dam-good-manager-releases/wiki/FAQ#what-should-i-send) lists what helps most.
 
 If a test finds a mod that really is broken, the mod's author is the one who can fix it. I'd still like to hear that the test caught it.
 

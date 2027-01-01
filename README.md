@@ -40,7 +40,7 @@ Applying a playset turns off every mod that isn't in it. **Undo the last apply**
 ## Help and bug reports
 
 - Want to help test? [Testing the beta](TESTING.md) lists what to try, what to report and the known limits.
-- Read the [FAQ](FAQ.md) first. It covers what a test can and can't catch.
+- The [guide](https://github.com/mdisturbed/dam-good-manager-releases/wiki) walks through every part of the app, and the [FAQ](https://github.com/mdisturbed/dam-good-manager-releases/wiki/FAQ) covers what a test can and can't catch.
 - To report a problem, [open an issue](../../issues/new/choose). You need a free GitHub account.
 
 ---
