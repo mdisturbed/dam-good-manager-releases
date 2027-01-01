@@ -12,7 +12,7 @@ This is a beta, so expect some rough edges.
 
 ## Download
 
-Get the newest zip from [Releases](../../releases). It's the file that ends in `apple-silicon.zip`.
+Open [Releases](../../releases), then open **Assets** and pick the file that ends in `apple-silicon.zip`.
 
 The app is signed by SudoBuiltApps and checked by Apple.
 
