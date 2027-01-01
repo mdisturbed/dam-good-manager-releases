@@ -1,0 +1,55 @@
+name: Report a problem
+description: Something went wrong, or confused you, in Dam Good Manager
+body:
+  - type: markdown
+    attributes:
+      value: One problem per report, please. Reports are public, so leave out anything private.
+  - type: textarea
+    id: did
+    attributes:
+      label: What did you do?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+      description: You can drag a screenshot in here.
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Test result, if you ran one
+      options:
+        - I didn't run a test
+        - Passed
+        - Passed with errors
+        - Crashed
+        - Not responding
+  - type: input
+    id: app
+    attributes:
+      label: Dam Good Manager version
+      description: In the menu bar, open Dam Good Manager > About Dam Good Manager.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Timberborn version
+      placeholder: 1.1.2.9
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model and macOS version
+  - type: input
+    id: setup
+    attributes:
+      label: Faction, map and number of mods
+  - type: textarea
+    id: files
+    attributes:
+      label: Anything else that helps
+      description: An exported playset, or for a crash the newest zip in Documents/Timberborn/Error reports. These can show your Mac user name, so check them first.
